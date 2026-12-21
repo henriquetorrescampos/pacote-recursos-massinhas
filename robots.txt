@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://recursosinfantis.com.br/massinha/sitemap.xml
