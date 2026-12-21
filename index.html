@@ -98,7 +98,7 @@
           { "@type": "Question", "name": "Quais são as formas de pagamento?", "acceptedAnswer": { "@type": "Answer", "text": "Pix e cartão de crédito, em ambiente de pagamento seguro." } },
           { "@type": "Question", "name": "E se eu não gostar?", "acceptedAnswer": { "@type": "Answer", "text": "Você tem 7 dias de garantia incondicional. Se achar que o material não é para você, basta pedir e devolvemos 100% do valor." } },
           { "@type": "Question", "name": "O acesso expira?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Os arquivos são seus: baixe, guarde e imprima sempre que quiser." } },
-          { "@type": "Question", "name": "Como falo com o suporte?", "acceptedAnswer": { "@type": "Answer", "text": "Pelo e-mail de compra ou pelo WhatsApp de suporte indicado na página." } }
+          { "@type": "Question", "name": "Como falo com o suporte?", "acceptedAnswer": { "@type": "Answer", "text": "Pelo e-mail informado no recebimento da sua compra." } }
         ]
       }
     ]
@@ -329,8 +329,6 @@
     .cta-fixo .info b{font-family:var(--titulo);font-size:1.35rem;color:var(--verde)}
     .cta-fixo .btn{min-height:52px;font-size:1rem;padding:10px 14px;min-width:0;box-shadow:0 4px 0 var(--verde-esc)}
     @media(min-width:960px){.cta-fixo{display:none}}
-    .whats{position:fixed;right:16px;bottom:90px;z-index:61;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.2)}
-    @media(min-width:960px){.whats{bottom:24px}}
 
     /* Decor */
     .blob{position:absolute;z-index:0;opacity:.5;pointer-events:none}
@@ -623,7 +621,7 @@
           <details><summary>Quais são as formas de pagamento?</summary><p>Pix e cartão de crédito, em ambiente de pagamento seguro.</p></details>
           <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional. Se achar que o material não é para você, basta pedir e devolvemos 100% do valor.</p></details>
           <details><summary>O acesso expira?</summary><p>Não. Os arquivos são seus: baixe, guarde e imprima sempre que quiser.</p></details>
-          <details><summary>Como falo com o suporte?</summary><p>Pelo e-mail de compra ou pelo WhatsApp de suporte indicado na página.</p></details>
+          <details><summary>Como falo com o suporte?</summary><p>Pelo e-mail informado no recebimento da sua compra.</p></details>
         </div>
       </div>
     </section>
@@ -638,8 +636,6 @@
         <a href="https://recursosinfantis.com.br/">Recursos Infantis</a>
       </nav>
       <p>© <span id="ano">2026</span> Lapidar Educação • LAPIDAR CLÍNICA MULTIDISCIPLINAR • CNPJ 63.632.994/0001-89</p>
-      <p>Produto digital. O pagamento é processado por plataforma de pagamento parceira, em ambiente seguro.</p>
-      <p>Este site não faz parte do Facebook, Google ou TikTok e não é endossado por essas empresas.</p>
     </div>
   </footer>
 
@@ -649,11 +645,6 @@
     <a class="btn" data-checkout="principal" href="#oferta" tabindex="-1">Quero agora</a>
   </div>
 
-  <!-- WhatsApp: aparece só se CONFIG.whatsapp estiver preenchido -->
-  <a class="whats" id="whats" href="#" target="_blank" rel="noopener" aria-label="Falar com o suporte no WhatsApp" hidden>
-    <svg width="30" height="30" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5.1c2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.6-.4z"/></svg>
-  </a>
-
   <script>
     /* =====================================================================
        CONFIGURAÇÃO: edite só este bloco
@@ -662,8 +653,6 @@
       checkout: {
         principal: "[LINK_CHECKOUT_KIT_MASSINHA]"   // ex.: "https://pay.monetizze.com.br/XXXXXX"
       },
-      whatsapp: "",               // só números com DDI e DDD, ex.: "5562999999999". Vazio = botão escondido
-      whatsappMensagem: "Olá! Tenho uma dúvida sobre o kit Mãozinhas na Massinha.",
       preco: {
         por: "47,90",
         de: "",                   // preço "de" real, ex.: "97,00". Vazio = sem preço riscado
@@ -746,13 +735,6 @@
           if (window.ttq) ttq.track('InitiateCheckout', { value: valor, currency: 'BRL', content_name: 'Kit Mãozinhas na Massinha' });
         });
       });
-
-      // WhatsApp
-      if (CONFIG.whatsapp) {
-        const w = document.getElementById('whats');
-        w.href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(CONFIG.whatsappMensagem);
-        w.hidden = false;
-      }
 
       // Depoimentos
       if (CONFIG.depoimentos.length) {
