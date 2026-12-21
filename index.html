@@ -296,7 +296,8 @@
     .selo-200 small{font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
     @media(max-width:600px){.selo-200{width:86px;height:86px;border-width:3px;right:0;top:-8%}.selo-200 b{font-size:1.6rem}.selo-200 small{font-size:.66rem}}
     .pagamentos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
-    .pagamentos span{font-size:.78rem;font-weight:800;border:1.5px solid #E3E6EE;border-radius:8px;padding:5px 10px;color:var(--texto-2);background:#FAFBFD}
+    .pagamentos span{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:38px;min-width:64px;font-size:.78rem;font-weight:800;border:1.5px solid #E3E6EE;border-radius:8px;padding:5px 10px;color:var(--texto-2);background:#fff}
+    .pagamentos b{font-family:var(--titulo);font-size:1.05rem;font-weight:800;letter-spacing:.01em}
 
     /* Garantia */
     .garantia-box{display:grid;gap:22px;align-items:center;background:#fff;border-radius:28px;padding:28px 24px;box-shadow:var(--sombra);max-width:900px;margin:0 auto}
@@ -580,7 +581,12 @@
             </div>
             <div class="oferta-cta"><a class="btn btn-pulso" data-checkout="principal" href="#oferta">Sim, quero o kit completo</a></div>
             <div class="micro"><span>🔒 Pagamento seguro</span><span>⚡ Acesso imediato</span><span>🛡️ Garantia de 7 dias</span></div>
-            <div class="pagamentos" aria-label="Formas de pagamento"><span>PIX</span><span>VISA</span><span>MASTERCARD</span><span>ELO</span><span>AMEX</span></div>
+            <div class="pagamentos" role="list" aria-label="Formas de pagamento">
+              <span role="listitem" title="Pix"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#32BCAD" d="M5.283 18.36a3.505 3.505 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.504 3.504 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.505 3.505 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.505 3.505 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.483 2.483 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.482 2.482 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.482 2.482 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.483 2.483 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/></svg><b style="color:#32BCAD">pix</b></span>
+              <span role="listitem" title="Visa"><svg viewBox="0 0 64 22" width="52" height="18" aria-label="Visa" role="img"><text x="32" y="18" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="21" fill="#1A1F71" letter-spacing="-.5">VISA</text></svg></span>
+              <span role="listitem" title="Mastercard"><svg viewBox="0 0 38 24" width="38" height="24" aria-label="Mastercard" role="img"><circle cx="13" cy="12" r="10" fill="#EB001B"/><circle cx="25" cy="12" r="10" fill="#F79E1B"/><path fill="#FF5F00" d="M19 4a10 10 0 0 1 0 16 10 10 0 0 1 0-16z"/></svg></span>
+              <span role="listitem">ELO</span><span role="listitem">AMEX</span>
+            </div>
           </div>
         </div>
       </div>
