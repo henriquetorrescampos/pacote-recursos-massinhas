@@ -172,6 +172,10 @@
     .hero-sub{grid-area:sub} .preco-hero{grid-area:preco} .hero .cta-bloco{grid-area:cta;margin-top:6px} .hero-lista{grid-area:lista;margin:22px 0 0}
     .marca{display:flex;align-items:center;gap:8px;font-family:var(--titulo);font-weight:800;font-size:1.05rem;color:var(--texto);margin-bottom:10px}
     .marca-icone{width:30px;height:30px}
+    .marca{flex-wrap:wrap}
+    .marca-por{display:inline-flex;align-items:center;gap:6px;font-family:var(--corpo,inherit);font-weight:600;font-size:.78rem;color:var(--texto-2);padding-left:10px;margin-left:2px;border-left:1.5px solid #E3D6C4}
+    .marca-por img{height:22px;width:auto}
+    @media(max-width:759px){.marca{row-gap:2px}.marca-por{flex-basis:100%;border:0;padding-left:38px;margin:0;font-size:.74rem}.marca-por img{height:19px}}
     .hero h1 .linha2{display:block;color:var(--laranja)}
     .hero-sub{font-size:1.02rem;line-height:1.55;color:var(--texto-2);margin-bottom:12px}
     .hero-lista{list-style:none;padding:0;display:grid;gap:8px}
@@ -222,7 +226,8 @@
     .passos-missao .ico{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem}
     .passos-missao b{display:block}
     .autoridade{display:flex;gap:14px;align-items:center;margin-top:18px;background:var(--verde-claro);border-left:5px solid var(--verde);border-radius:16px;padding:14px 16px}
-    .autoridade .ico{flex:none;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.5rem}
+    .autoridade .ico{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.5rem;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+    .autoridade .ico img{width:34px;height:34px}
     .autoridade p{margin:0}
     @media(min-width:960px){.apres-grid{grid-template-columns:1fr 1fr;gap:56px}}
 
@@ -341,6 +346,7 @@
     footer{background:#151C30;color:#AEB6CC;font-size:.88rem;padding:26px 0 calc(100px + env(safe-area-inset-bottom));text-align:center}
     footer a{color:#DDE3F2;display:inline-block;padding:10px 4px}
     footer p{margin:0 0 .6em}
+    .rodape-logo{height:34px;width:auto;margin:0 auto 10px;display:block;opacity:.95}
     .rodape-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin-bottom:8px}
 
     /* Flutuantes */
@@ -378,6 +384,7 @@
         <div class="marca" aria-label="Mãozinhas na Massinha">
           <svg class="marca-icone" viewBox="0 0 40 40" aria-hidden="true"><circle cx="13" cy="15" r="9" fill="#E8590C"/><circle cx="27" cy="13" r="7" fill="#1D6FD1"/><circle cx="24" cy="27" r="9" fill="#15803D"/><circle cx="12" cy="28" r="5" fill="#FFC83D"/></svg>
           Mãozinhas na Massinha
+          <span class="marca-por">por <img src="img/logo-lapidar.webp" width="638" height="120" alt="Lapidar Educação" decoding="async"></span>
         </div>
         <h1>+600 atividades com massinha <span class="linha2">prontas para imprimir e brincar</span></h1>
         <p class="hero-sub">São <strong>+600 atividades de massinha em temas ilustrados</strong> para seu filho largar a tela, colocar as mãozinhas para trabalhar e aprender <strong>cores, formas e números</strong> brincando.</p>
@@ -447,7 +454,7 @@
             <li><span class="ico" style="background:#FFE7F0" aria-hidden="true">😊</span><span><b>Emoções e criação livre</b>montar rostinhos feliz, triste ou surpreso, modelar passo a passo e inventar.</span></li>
           </ul>
           <div class="autoridade">
-            <span class="ico" aria-hidden="true">🩺</span>
+            <span class="ico"><img src="img/logo-lapidar-icone.webp" width="121" height="120" alt="Lapidar Educação" loading="lazy" decoding="async"></span>
             <p><strong>Cada uma das atividades foi desenvolvida pelos nossos terapeutas da Clínica Lapidar</strong>, pensando no desenvolvimento real das crianças.</p>
           </div>
         </div>
@@ -460,7 +467,7 @@
         <div class="centro revelar">
           <span class="eyebrow">O que você recebe</span>
           <h2 id="t-temas">Dezenas de temas de massinha, <span class="destaque-a">um mais divertido que o outro</span></h2>
-          <p class="sub">Super-heróis, dinossauros, fundo do mar, circo, fadas, piratas, robôs, Natal e muito mais. Cada tema tem personagens próprios e 10 pranchas com atividades das mais simples às mais criativas.</p>
+          <p class="sub">Super-heróis, dinossauros, fundo do mar, circo, fadas, piratas, robôs, Natal e muito mais. Cada tema tem personagens próprios – são mais de 600 atividades, das mais simples às mais criativas.</p>
         </div>
         <figure class="temas-mosaico revelar">
           <picture>
@@ -694,6 +701,7 @@
 
   <footer>
     <div class="container">
+      <img class="rodape-logo" src="img/logo-lapidar-branca.webp" width="638" height="120" alt="Lapidar Educação" loading="lazy" decoding="async">
       <nav class="rodape-links" aria-label="Links institucionais">
         <a href="termos.html">Termos de uso</a>
         <a href="privacidade.html">Política de privacidade</a>
