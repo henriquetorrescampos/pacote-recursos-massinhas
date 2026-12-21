@@ -96,7 +96,7 @@
         "@type": "FAQPage",
         "mainEntity": [
           { "@type": "Question", "name": "A massinha vem junto?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O kit é 100% digital: você recebe as 100 pranchas em PDF para imprimir. Funciona com qualquer massinha de modelar, comprada ou caseira." } },
-          { "@type": "Question", "name": "Como recebo o material?", "acceptedAnswer": { "@type": "Answer", "text": "Assim que o pagamento é confirmado, você recebe no e-mail cadastrado o link para baixar os 10 PDFs. No Pix e no cartão a liberação é imediata." } },
+          { "@type": "Question", "name": "Como recebo o material?", "acceptedAnswer": { "@type": "Answer", "text": "Assim que o pagamento é confirmado, você recebe no e-mail cadastrado o link para baixar os PDFs. No Pix e no cartão a liberação é imediata." } },
           { "@type": "Question", "name": "Preciso imprimir? Em qual papel?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Imprima em A4 paisagem, de preferência em papel couchê 180 g. Plastifique ou coloque cada prancha numa pasta plástica para reutilizar quantas vezes quiser." } },
           { "@type": "Question", "name": "Para qual idade é indicado?", "acceptedAnswer": { "@type": "Answer", "text": "Para crianças pequenas na fase de desenvolver a coordenação motora fina, sempre com a ajuda de um adulto. As missões são curtas e têm níveis variados: fazer bolinhas, cobrinhas, achatar, contar e criar." } },
           { "@type": "Question", "name": "Posso usar na escola ou no consultório?", "acceptedAnswer": { "@type": "Answer", "text": "Pode. O material foi pensado para pais, professores, psicopedagogos, terapeutas ocupacionais e fonoaudiólogos. Imprima quantas cópias precisar para uso com as suas crianças." } },
@@ -281,6 +281,17 @@
     @media(hover:hover){.carrossel-nav button:hover{background:var(--creme-2)}}
     @media(min-width:760px){.trilho figure{flex-basis:46%}}
 
+    /* Extras do combo */
+    .extras{background:var(--verde-claro)}
+    .extras-grid{display:grid;gap:16px;margin-top:24px}
+    .extra{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra-2);display:flex;flex-direction:column}
+    .extra img{width:100%;aspect-ratio:900/636;object-fit:cover}
+    .extra-corpo{padding:16px 18px 20px}
+    .extra-corpo h3{font-size:1.2rem;margin-bottom:.35em}
+    .extra-corpo p{margin:0;font-size:.96rem;color:var(--texto-2)}
+    .extra-tag{display:inline-block;font-size:.78rem;font-weight:800;background:var(--verde);color:#fff;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+    @media(min-width:760px){.extras-grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+
     /* Como funciona */
     .passos{display:grid;gap:18px;margin-top:30px;counter-reset:passo}
     .passo{background:#fff;border-radius:var(--raio);padding:26px 22px 22px;box-shadow:var(--sombra-2);position:relative}
@@ -431,7 +442,7 @@
           <div class="dor-card revelar"><span class="emoji" aria-hidden="true">🤯</span><p>Você compra massinha, mas em 5 minutos ela vira uma bola marrom e a brincadeira acaba.</p></div>
           <div class="dor-card revelar"><span class="emoji" aria-hidden="true">⏳</span><p>Falta tempo para pesquisar e preparar atividade nova todo dia, em casa ou na sala de aula.</p></div>
         </div>
-        <p class="virada revelar">A massinha é uma das melhores ferramentas para desenvolver as mãozinhas. <br>O que falta é <span class="destaque-v">uma missão clara</span> para a criança cumprir. É isso que as pranchas fazem.</p>
+        <p class="virada revelar">A massinha é uma das melhores ferramentas para desenvolver as mãozinhas. <br>O que falta é <span class="destaque-v">uma missão clara</span> para a criança cumprir. É isso que as atividades fazem.</p>
       </div>
     </section>
 
@@ -540,6 +551,9 @@
             <figure><img src="img/prancha-espaco-estrelas.webp" srcset="img/prancha-espaco-estrelas-600.webp 600w, img/prancha-espaco-estrelas.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 7 estrelas no céu com bolinhas amarelas de massinha"><figcaption>Espaço • 7 estrelas no céu</figcaption></figure>
             <figure><img src="img/prancha-monstrinhos-dentinhos.webp" srcset="img/prancha-monstrinhos-dentinhos-600.webp 600w, img/prancha-monstrinhos-dentinhos.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha conte os dentinhos do monstrinho com 6 bolinhas brancas"><figcaption>Monstrinhos • Conte os dentinhos</figcaption></figure>
             <figure><img src="img/prancha-natal-arvore.webp" srcset="img/prancha-natal-arvore-600.webp 600w, img/prancha-natal-arvore.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 8 bolas na árvore de Natal com bolinhas coloridas de massinha"><figcaption>Natal • 8 bolas na árvore</figcaption></figure>
+            <figure><img src="img/prancha-extra-frutas-melancia.webp" srcset="img/prancha-extra-frutas-melancia-600.webp 600w, img/prancha-extra-frutas-melancia.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Atividade vamos cortar a melancia: modelar a fruta com massinha e cortar nas linhas pontilhadas"><figcaption>Extra Frutas • Vamos cortar a melancia?</figcaption></figure>
+            <figure><img src="img/prancha-extra-avd-dentinhos.webp" srcset="img/prancha-extra-avd-dentinhos-600.webp 600w, img/prancha-extra-avd-dentinhos.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Atividade vamos escovar os dentinhos: modelar a pasta de dente com massinha seguindo o pontilhado"><figcaption>Extra AVD • Vamos escovar os dentinhos?</figcaption></figure>
+            <figure><img src="img/prancha-extra-numeros-centopeia.webp" srcset="img/prancha-extra-numeros-centopeia-600.webp 600w, img/prancha-extra-numeros-centopeia.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Atividade centopeia dos números: modelar a quantidade de bolinhas de 1 a 5"><figcaption>Extra Números • Centopeia dos números</figcaption></figure>
           </div>
           <div class="carrossel-nav">
             <button type="button" data-dir="-1" aria-label="Ver prancha anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
@@ -552,6 +566,43 @@
       </div>
     </section>
 
+    <!-- EXTRAS DO COMBO -->
+    <section class="secao extras" aria-labelledby="t-extras">
+      <div class="container">
+        <div class="centro revelar">
+          <span class="eyebrow">E tem mais no combo</span>
+          <h2 id="t-extras">+3 kits extras <span class="destaque-v">inclusos</span></h2>
+          <p class="sub">Além dos 10 temas, você leva mais 3 materiais desenvolvidos pelos terapeutas da Clínica Lapidar.</p>
+        </div>
+        <div class="extras-grid">
+          <article class="extra revelar">
+            <img src="img/extra-frutas.webp" srcset="img/extra-frutas-480.webp 480w, img/extra-frutas.webp 900w" sizes="(max-width: 759px) 92vw, 340px" width="900" height="636" loading="lazy" decoding="async" alt="Capa do kit Modelando com Massinha: atividades de cortar frutas para motricidade fina e seletividade alimentar">
+            <div class="extra-corpo">
+              <span class="extra-tag">11 atividades</span>
+              <h3>Cortando com Massinha: Frutas</h3>
+              <p>A criança modela banana, pera, melancia, morango, uva, abacate, mamão e cereja e corta nas linhas pontilhadas. Trabalha <strong>motricidade fina</strong> e ajuda na <strong>seletividade alimentar</strong>.</p>
+            </div>
+          </article>
+          <article class="extra revelar">
+            <img src="img/extra-avd.webp" srcset="img/extra-avd-480.webp 480w, img/extra-avd.webp 900w" sizes="(max-width: 759px) 92vw, 340px" width="900" height="636" loading="lazy" decoding="async" alt="Capa do kit Atividades para estimular a motricidade fina com temas de AVD: banho, escovar os dentes, banheiro, vestir e comer">
+            <div class="extra-corpo">
+              <span class="extra-tag">11 atividades</span>
+              <h3>Motricidade Fina: Rotina (AVD)</h3>
+              <p>Cadarço, fio dental, escovar os dentes, abotoar a camisa, prato de macarrão, salada, banho, lavar as mãos e desfralde. A rotina da criança virando <strong>brincadeira de autonomia</strong>.</p>
+            </div>
+          </article>
+          <article class="extra revelar">
+            <img src="img/extra-numeros.webp" srcset="img/extra-numeros-480.webp 480w, img/extra-numeros.webp 900w" sizes="(max-width: 759px) 92vw, 340px" width="900" height="636" loading="lazy" decoding="async" alt="Capa do kit Modelagem dos Números: atividades com massinha para reconhecer, modelar e praticar os números">
+            <div class="extra-corpo">
+              <span class="extra-tag">6 pranchas</span>
+              <h3>Modelagem dos Números</h3>
+              <p>Modelar os números no pontilhado e fazer a quantidade certa de bolinhas: centopeia, sorvetes e flores. <strong>Reconhecer números e contar</strong> com as mãos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- COMO FUNCIONA -->
     <section class="secao" aria-labelledby="t-como">
       <div class="container">
@@ -560,7 +611,7 @@
           <h2 id="t-como">Do e-mail à mesa em <span class="destaque-v">3 passos</span></h2>
         </div>
         <div class="passos">
-          <div class="passo revelar"><h3>Receba</h3><p>Pagou, recebeu: o link dos 10 PDFs chega no seu e-mail. No Pix e no cartão a liberação é imediata.</p></div>
+          <div class="passo revelar"><h3>Receba</h3><p>Pagou, recebeu: o link dos PDFs chega no seu e-mail. No Pix e no cartão a liberação é imediata.</p></div>
           <div class="passo revelar"><h3>Imprima</h3><p>Em A4 paisagem, de preferência em papel couchê 180 g. Plastifique ou use pastas plásticas para reaproveitar.</p></div>
           <div class="passo revelar"><h3>Brinque</h3><p>Separe as cores indicadas, leia a missão com a criança e deixe as mãozinhas trabalharem.</p></div>
         </div>
@@ -646,7 +697,7 @@
         </div>
         <div class="faq-lista">
           <details><summary>A massinha vem junto?</summary><p>Não. O kit é 100% digital: você recebe as 100 pranchas em PDF para imprimir. Funciona com qualquer massinha de modelar, comprada ou caseira.</p></details>
-          <details><summary>Como recebo o material?</summary><p>Assim que o pagamento é confirmado, você recebe no e-mail cadastrado o link para baixar os 10 PDFs. No Pix e no cartão a liberação é imediata.</p></details>
+          <details><summary>Como recebo o material?</summary><p>Assim que o pagamento é confirmado, você recebe no e-mail cadastrado o link para baixar os PDFs. No Pix e no cartão a liberação é imediata.</p></details>
           <details><summary>Preciso imprimir? Em qual papel?</summary><p>Sim. Imprima em A4 paisagem, de preferência em papel couchê 180 g. Plastifique ou coloque cada prancha numa pasta plástica para reutilizar quantas vezes quiser.</p></details>
           <details><summary>Para qual idade é indicado?</summary><p>Para crianças pequenas na fase de desenvolver a coordenação motora fina, sempre com a ajuda de um adulto. As missões são curtas e têm níveis variados: fazer bolinhas, cobrinhas, achatar, contar e criar.</p></details>
           <details><summary>Posso usar na escola ou no consultório?</summary><p>Pode. O material foi pensado para pais, professores, psicopedagogos, terapeutas ocupacionais e fonoaudiólogos. Imprima quantas cópias precisar para uso com as suas crianças.</p></details>
@@ -730,7 +781,9 @@
       const check = '<span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4"><path d="M5 12l5 5 9-10"/></svg></span>';
       document.getElementById('lista-oferta').innerHTML =
         TEMAS.map(t => `<li>${check}<span>${t.nome} <small style="white-space:nowrap">(10 pranchas)</small></span></li>`).join('') +
-        `<li>${check}<span>10 guias rápidos de uso para pais, professores e terapeutas</span></li>`;
+        `<li>${check}<span>10 guias rápidos de uso para pais, professores e terapeutas</span></li>` +
+        ['Extra: Cortando com Massinha – Frutas <small style="white-space:nowrap">(11 atividades)</small>', 'Extra: Motricidade Fina – Rotina (AVD) <small style="white-space:nowrap">(11 atividades)</small>', 'Extra: Modelagem dos Números <small style="white-space:nowrap">(6 pranchas)</small>']
+          .map(t => `<li>${check}<span>${t}</span></li>`).join('');
 
       // Preços
       document.querySelectorAll('[data-preco-por]').forEach(el => el.textContent = CONFIG.preco.por);
