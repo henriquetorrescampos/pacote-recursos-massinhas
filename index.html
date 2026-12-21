@@ -336,6 +336,11 @@
     footer a{color:#DDE3F2;display:inline-block;padding:10px 4px}
     footer p{margin:0 0 .6em}
     .rodape-logo{height:34px;width:auto;margin:0 auto 10px;display:block;opacity:.95}
+    .rodape-cursos{margin:4px 0 14px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.1)}
+    .rodape-titulo{font-family:var(--titulo);font-weight:800;color:#fff;font-size:1rem;margin:0 0 6px!important}
+    .rodape-cursos-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+    .rodape-cursos-links a{border:1.5px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 18px;font-weight:700;text-decoration:none}
+    .rodape-cursos-links a:hover{background:rgba(255,255,255,.08)}
     .rodape-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin-bottom:8px}
 
     /* Flutuantes */
@@ -654,6 +659,13 @@
   <footer>
     <div class="container">
       <img class="rodape-logo" src="img/logo-lapidar-branca.webp" width="638" height="120" alt="Lapidar Educação" loading="lazy" decoding="async">
+      <nav class="rodape-cursos" aria-labelledby="t-cursos">
+        <p id="t-cursos" class="rodape-titulo">Conheça nossos cursos</p>
+        <div class="rodape-cursos-links">
+          <a href="https://descomplicaaba.com.br/" target="_blank" rel="noopener">Descomplica ABA</a>
+          <a href="https://descomplicanvbmapp.com.br/" target="_blank" rel="noopener">Descomplica VB-MAPP</a>
+        </div>
+      </nav>
       <nav class="rodape-links" aria-label="Links institucionais">
         <a href="termos.html">Termos de uso</a>
         <a href="privacidade.html">Política de privacidade</a>
