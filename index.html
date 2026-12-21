@@ -210,7 +210,10 @@
     @media(min-width:760px){.dor-grid{grid-template-columns:repeat(3,1fr)}}
 
     /* Apresentação */
+    .titulo-secao{margin-bottom:22px}
+    .apres-titulo{font-size:clamp(1.35rem,5.4vw,1.9rem);font-weight:800}
     .apres-grid{display:grid;gap:28px;align-items:center}
+    @media(min-width:760px){.titulo-secao{margin-bottom:36px}}
     .apres-img{border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);border:6px solid #fff;background:#fff;transform:rotate(-1.5deg)}
     .passos-missao{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
     .passos-missao li{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:16px;padding:14px 16px;box-shadow:var(--sombra-2)}
@@ -432,14 +435,16 @@
 
     <!-- APRESENTAÇÃO -->
     <section class="secao" aria-labelledby="t-apres">
+      <div class="container centro revelar">
+        <h2 id="t-apres" class="titulo-secao">Conheça o <span class="destaque-l">kit</span></h2>
+      </div>
       <div class="container apres-grid">
         <div class="apres-img revelar">
           <img src="img/prancha-casa-formas.webp" srcset="img/prancha-casa-formas-600.webp 600w, img/prancha-casa-formas.webp 900w" sizes="(max-width: 959px) 92vw, 520px" width="900" height="636" loading="lazy" decoding="async"
                alt="Prancha de massinha Monte a casinha: a criança cobre triângulo, quadrado e retângulo com massinha">
         </div>
         <div class="revelar">
-          <span class="eyebrow">Conheça o kit</span>
-          <h2 id="t-apres">Cada atividade é uma <span class="destaque-a">missão curta</span> que a criança consegue cumprir</h2>
+          <h3 class="apres-titulo">Cada atividade é uma <span class="destaque-a">missão curta</span> que a criança consegue cumprir</h3>
           <p>As <strong>atividades de massinha</strong> são folhas ilustradas em A4 com um desafio simples no topo e as cores de massinha sugeridas no canto. A criança lê a missão com um adulto e completa a cena com as próprias mãos.</p>
           <ul class="passos-missao">
             <li><span class="ico" style="background:#FFE9D6" aria-hidden="true">⚪</span><span><b>Fazer bolinhas e contar</b>ovos no ninho, maçãs na árvore, pérolas na concha: contagem de 1 a 10.</span></li>
