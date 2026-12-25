@@ -227,12 +227,7 @@
     
 
     /* Benefícios */
-    .beneficios-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
-    .beneficio{background:#fff;border-radius:var(--raio);padding:20px 16px;text-align:center;box-shadow:var(--sombra-2)}
-    .beneficio .ico{width:58px;height:58px;margin:0 auto 10px;border-radius:18px;display:grid;place-items:center;font-size:1.8rem}
-    .beneficio h3{font-size:1.08rem;margin-bottom:.3em}
-    .beneficio p{font-size:.9rem;color:var(--texto-2);margin:0}
-    @media(min-width:900px){.beneficios-grid{grid-template-columns:repeat(4,1fr)}}
+    
 
     /* Galeria */
     .bonus{background:linear-gradient(180deg,var(--creme) 0%,#FFF3DE 100%)}
@@ -250,16 +245,7 @@
     .bonus-minis{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
     .bonus-minis img{width:100%;height:auto;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.12);background:#fff}
     @media(min-width:760px){.bonus-mais{grid-template-columns:1fr 1.4fr;align-items:center;padding:20px 24px}.bonus-minis{grid-template-columns:repeat(6,1fr)}}
-    .galeria{background:var(--rosa-claro)}
-    .carrossel{position:relative;margin-top:28px}
-    .trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
-    .trilho figure{flex:0 0 86%;max-width:520px;margin:0;scroll-snap-align:center;background:#fff;border-radius:18px;padding:10px;box-shadow:var(--sombra-2)}
-    .trilho img{border-radius:10px;aspect-ratio:900/636;width:100%;object-fit:cover}
-    .trilho figcaption{font-weight:700;font-size:.92rem;text-align:center;padding:8px 4px 2px}
-    .carrossel-nav{display:flex;justify-content:center;gap:12px;margin-top:6px}
-    .carrossel-nav button{width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--texto);box-shadow:var(--sombra-2);cursor:pointer;display:grid;place-items:center}
-    @media(hover:hover){.carrossel-nav button:hover{background:var(--creme-2)}}
-    @media(min-width:760px){.trilho figure{flex-basis:46%}}
+    
 
     /* Como funciona */
     .passos{display:grid;gap:18px;margin-top:30px;counter-reset:passo}
@@ -426,55 +412,6 @@
           <div class="dor-card revelar"><span class="emoji" aria-hidden="true">📱</span><p>A criança só se acalma com o celular ou a TV, e você sente culpa toda vez que entrega a tela.</p></div>
           <div class="dor-card revelar"><span class="emoji" aria-hidden="true">🤯</span><p>Você compra massinha, mas em 5 minutos ela vira uma bola marrom e a brincadeira acaba.</p></div>
           <div class="dor-card revelar"><span class="emoji" aria-hidden="true">⏳</span><p>Falta tempo para pesquisar e preparar atividade nova todo dia, em casa ou na sala de aula.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BENEFÍCIOS -->
-    <section class="secao" aria-labelledby="t-benef">
-      <div class="container">
-        <div class="centro revelar">
-          <span class="eyebrow">Desenvolvimento brincando</span>
-          <h2 id="t-benef">O que as <span class="destaque-l">mãozinhas</span> aprendem</h2>
-        </div>
-        <div class="beneficios-grid">
-          <div class="beneficio revelar"><div class="ico" style="background:#FFE9D6" aria-hidden="true">✋</div><h3>Coordenação motora fina</h3><p>Rolar, achatar e apertar fortalece os dedos e prepara para segurar o lápis.</p></div>
-          <div class="beneficio revelar"><div class="ico" style="background:#E4F6E8" aria-hidden="true">🎨</div><h3>Cores e formas</h3><p>Combinar cores e reconhecer formas geométricas brincando.</p></div>
-          <div class="beneficio revelar"><div class="ico" style="background:#FFF4CC" aria-hidden="true">🔢</div><h3>Contagem e números</h3><p>Contar de 1 a 10 com bolinhas que dá para tocar.</p></div>
-          <div class="beneficio revelar"><div class="ico" style="background:#FFE7F0" aria-hidden="true">💡</div><h3>Emoções e criatividade</h3><p>Montar rostinhos, nomear o que sente e inventar do seu jeito.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- GALERIA -->
-    <section class="secao galeria" aria-labelledby="t-galeria">
-      <div class="container">
-        <div class="centro revelar">
-          <span class="eyebrow">Veja por dentro</span>
-          <h2 id="t-galeria">Algumas das <span class="destaque-l">1600 atividades</span></h2>
-        </div>
-        <div class="carrossel">
-          <div class="trilho" id="trilho" tabindex="0" aria-label="Galeria de pranchas de massinha. Deslize para ver mais.">
-            <figure><img src="img/prancha-fazenda-macas.webp" srcset="img/prancha-fazenda-macas-600.webp 600w, img/prancha-fazenda-macas.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 6 maçãs na árvore: fazer bolinhas vermelhas e contar até 6"><figcaption>Fazenda • 6 maçãs na árvore</figcaption></figure>
-            <figure><img src="img/prancha-fundo-do-mar-tentaculos.webp" srcset="img/prancha-fundo-do-mar-tentaculos-600.webp 600w, img/prancha-fundo-do-mar-tentaculos.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha os 8 tentáculos do polvo: cobrir com cobrinhas de massinha"><figcaption>Fundo do Mar • Os 8 tentáculos do Lulu</figcaption></figure>
-            <figure><img src="img/prancha-pizzaria-calabresa.webp" srcset="img/prancha-pizzaria-calabresa-600.webp 600w, img/prancha-pizzaria-calabresa.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 6 rodelas de calabresa na pizza para contar"><figcaption>Pizzaria • 6 rodelas de calabresa</figcaption></figure>
-            <figure><img src="img/prancha-aniversario-brigadeiros.webp" srcset="img/prancha-aniversario-brigadeiros-600.webp 600w, img/prancha-aniversario-brigadeiros.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 9 brigadeiros na bandeja: bolinhas de massinha e contagem até 9"><figcaption>Aniversário • 9 brigadeiros na bandeja</figcaption></figure>
-            <figure><img src="img/prancha-jardim-joaninha.webp" srcset="img/prancha-jardim-joaninha-600.webp 600w, img/prancha-jardim-joaninha.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha as 6 pintinhas da joaninha com bolinhas pretas de massinha"><figcaption>Jardim • As 6 pintinhas da joaninha</figcaption></figure>
-            <figure><img src="img/prancha-dinossauros-caminho.webp" srcset="img/prancha-dinossauros-caminho-600.webp 600w, img/prancha-dinossauros-caminho.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha as pegadas até o ninho: cobrinha de massinha sobre o caminho"><figcaption>Dinossauros • As pegadas até o ninho</figcaption></figure>
-            <figure><img src="img/prancha-espaco-estrelas.webp" srcset="img/prancha-espaco-estrelas-600.webp 600w, img/prancha-espaco-estrelas.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 7 estrelas no céu com bolinhas amarelas de massinha"><figcaption>Espaço • 7 estrelas no céu</figcaption></figure>
-            <figure><img src="img/prancha-monstrinhos-dentinhos.webp" srcset="img/prancha-monstrinhos-dentinhos-600.webp 600w, img/prancha-monstrinhos-dentinhos.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha conte os dentinhos do monstrinho com 6 bolinhas brancas"><figcaption>Monstrinhos • Conte os dentinhos</figcaption></figure>
-            <figure><img src="img/prancha-natal-arvore.webp" srcset="img/prancha-natal-arvore-600.webp 600w, img/prancha-natal-arvore.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Prancha 8 bolas na árvore de Natal com bolinhas coloridas de massinha"><figcaption>Natal • 8 bolas na árvore</figcaption></figure>
-            <figure><img src="img/prancha-extra-frutas-melancia.webp" srcset="img/prancha-extra-frutas-melancia-600.webp 600w, img/prancha-extra-frutas-melancia.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Atividade vamos cortar a melancia: modelar a fruta com massinha e cortar nas linhas pontilhadas"><figcaption>Extra Frutas • Vamos cortar a melancia?</figcaption></figure>
-            <figure><img src="img/prancha-extra-avd-dentinhos.webp" srcset="img/prancha-extra-avd-dentinhos-600.webp 600w, img/prancha-extra-avd-dentinhos.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Atividade vamos escovar os dentinhos: modelar a pasta de dente com massinha seguindo o pontilhado"><figcaption>Extra AVD • Vamos escovar os dentinhos?</figcaption></figure>
-            <figure><img src="img/prancha-extra-numeros-centopeia.webp" srcset="img/prancha-extra-numeros-centopeia-600.webp 600w, img/prancha-extra-numeros-centopeia.webp 900w" sizes="(max-width: 759px) 86vw, 520px" width="900" height="636" loading="lazy" decoding="async" alt="Atividade centopeia dos números: modelar a quantidade de bolinhas de 1 a 5"><figcaption>Extra Números • Centopeia dos números</figcaption></figure>
-          </div>
-          <div class="carrossel-nav">
-            <button type="button" data-dir="-1" aria-label="Ver prancha anterior"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-            <button type="button" data-dir="1" aria-label="Ver próxima prancha"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
-          </div>
-        </div>
-        <div class="cta-bloco">
-          <a class="btn" data-checkout="principal" href="#oferta">Quero adquirir as atividades</a>
         </div>
       </div>
     </section>
@@ -705,12 +642,6 @@
         document.getElementById('depoimentos').hidden = false;
       }
 
-      // Carrossel
-      const trilho = document.getElementById('trilho');
-      document.querySelectorAll('.carrossel-nav button').forEach(b => b.addEventListener('click', () => {
-        const passo = trilho.querySelector('figure').getBoundingClientRect().width + 16;
-        trilho.scrollBy({ left: passo * Number(b.dataset.dir), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-      }));
 
       // CTA fixo: aparece depois do hero e some na seção de oferta
       const fixo = document.getElementById('cta-fixo');
