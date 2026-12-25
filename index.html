@@ -41,8 +41,8 @@
   <!-- Performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="img/hero-real-mobile.webp" media="(max-width: 959px)" fetchpriority="high">
-  <link rel="preload" as="image" href="img/hero-real.webp" media="(min-width: 960px)">
+  <link rel="preload" as="image" href="img/hero-colagem-mobile.webp" media="(max-width: 959px)" fetchpriority="high">
+  <link rel="preload" as="image" href="img/hero-colagem.webp" media="(min-width: 960px)">
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap"></noscript>
   <script>document.documentElement.classList.add('js')</script>
@@ -76,7 +76,7 @@
         "@type": "Product",
         "name": "Mãozinhas na Massinha – Kit com +1600 Atividades de Massinha",
         "description": "Kit digital (PDF) com +1600 atividades em pranchas de massinha, em dezenas de temas ilustrados para imprimir. Atividades de coordenação motora fina, cores, formas, contagem, emoções e criatividade para crianças.",
-        "image": ["https://atividadesdemassinha.com.br/img/og-image.jpg", "https://atividadesdemassinha.com.br/img/hero-real.webp"],
+        "image": ["https://atividadesdemassinha.com.br/img/og-image.jpg", "https://atividadesdemassinha.com.br/img/hero-colagem.webp"],
         "brand": { "@type": "Brand", "name": "Recursos Infantis" },
         "offers": {
           "@type": "Offer",
@@ -183,9 +183,9 @@
     .hero-lista{list-style:none;padding:0;display:grid;gap:8px}
     .hero-lista li{display:flex;gap:10px;align-items:flex-start;font-weight:700}
     .check{flex:none;width:24px;height:24px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;margin-top:2px}
-    .hero-img{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--sombra);border:4px solid #fff;aspect-ratio:4/3;background:#FFE3C2}
+    .hero-img{position:relative;aspect-ratio:6/5}
     .hero-img picture{display:block;height:100%}
-    .hero-img img{width:100%;height:100%;object-fit:cover}
+    .hero-img img{width:100%;height:100%;object-fit:contain}
     .selo-100{position:absolute;left:14px;bottom:14px;width:96px;height:96px;border-radius:50%;background:var(--laranja);color:#fff;border:5px solid #fff;display:grid;place-items:center;text-align:center;font-family:var(--titulo);font-weight:800;line-height:.9;box-shadow:var(--sombra-2);transform:rotate(-8deg)}
     .selo-100 b{font-size:1.6rem;display:block}
     .selo-100 small{font-size:.8rem}
@@ -201,7 +201,7 @@
       .marca{font-size:1.25rem;margin-bottom:18px} .marca-icone{width:40px;height:40px}
       .hero h1{margin-bottom:.5em} .hero-sub{font-size:1.15rem;margin-bottom:18px} .hero-lista{margin:0 0 22px}
       .preco-hero .por{font-size:2.2rem}
-      .hero-img{aspect-ratio:4/3;border-radius:28px;border-width:6px;margin:0;align-self:center}
+      .hero-img{aspect-ratio:6/5;margin:0;align-self:center}
       .hero-img img{object-position:center}
       .hero .cta-bloco{margin-left:0;text-align:left}
       .hero .micro{justify-content:flex-start}
@@ -219,11 +219,6 @@
     /* Apresentação */
     .titulo-secao{margin:0 0 22px;line-height:1.6}
     @media(min-width:760px){.titulo-secao{margin-bottom:36px}}
-    .autoridade{display:flex;gap:14px;align-items:center;margin-top:18px;background:var(--verde-claro);border-left:5px solid var(--verde);border-radius:16px;padding:14px 16px}
-    .autoridade .ico{flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.5rem;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-    .autoridade .ico img{width:34px;height:34px}
-    .autoridade p{margin:0}
-    .autoridade-temas{max-width:760px;margin:24px auto 0}
     
 
     /* Temas */
@@ -408,9 +403,9 @@
       </div>
       <div class="hero-img">
         <picture>
-          <source media="(max-width: 959px)" srcset="img/hero-real-mobile.webp" width="800" height="600">
-          <img src="img/hero-real.webp" width="1200" height="900" fetchpriority="high" decoding="async"
-             alt="Criança cortando uma banana de massinha sobre a prancha plastificada Vamos cortar a banana, seguindo as linhas pontilhadas">
+          <source media="(max-width: 959px)" srcset="img/hero-colagem-mobile.webp" width="720" height="600">
+          <img src="img/hero-colagem.webp" width="1200" height="1000" fetchpriority="high" decoding="async"
+             alt="Fotos reais das pranchas em uso: criança cortando banana de massinha, prato de macarrão, maçã e cobrinha de massinha">
         </picture>
         <div class="selo-100" aria-hidden="true"><span><b>+1600</b><small>atividades</small></span></div>
       </div>
@@ -478,27 +473,8 @@
             <button type="button" data-dir="1" aria-label="Ver próxima prancha"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
           </div>
         </div>
-        <div class="autoridade autoridade-temas revelar">
-            <span class="ico"><img src="img/logo-lapidar-icone.webp" width="121" height="120" alt="Lapidar Educação" loading="lazy" decoding="async"></span>
-            <p><strong>Cada uma das atividades foi desenvolvida pelos nossos terapeutas da Clínica Lapidar</strong>, pensando no desenvolvimento real das crianças.</p>
-          </div>
         <div class="cta-bloco">
           <a class="btn" data-checkout="principal" href="#oferta">Quero adquirir as atividades</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- COMO FUNCIONA -->
-    <section class="secao" aria-labelledby="t-como">
-      <div class="container">
-        <div class="centro revelar">
-          <span class="eyebrow">Simples assim</span>
-          <h2 id="t-como">Do e-mail à mesa em <span class="destaque-v">3 passos</span></h2>
-        </div>
-        <div class="passos">
-          <div class="passo revelar"><h3>Receba</h3><p>Pagou, recebeu: o link dos PDFs chega no seu e-mail. No Pix e no cartão a liberação é imediata.</p></div>
-          <div class="passo revelar"><h3>Imprima</h3><p>Em A4 paisagem, de preferência em papel couchê 180 g. Plastifique ou use pastas plásticas para reaproveitar.</p></div>
-          <div class="passo revelar"><h3>Brinque</h3><p>Separe as cores indicadas, leia a missão com a criança e deixe as mãozinhas trabalharem.</p></div>
         </div>
       </div>
     </section>
@@ -509,7 +485,7 @@
         <div class="centro revelar">
           <span class="eyebrow">Presente para você</span>
           <h2 id="t-bonus">E ainda leva <span class="destaque-l">20 bônus</span> exclusivos</h2>
-          <p class="sub">Materiais extras da Clínica Lapidar para trabalhar <strong>emoções, higiene, letras e números</strong>. Vêm junto com o kit, sem pagar nada a mais.</p>
+          <p class="sub">Garantindo hoje, você leva estes <strong>presentes totalmente grátis</strong>.</p>
         </div>
         <div class="bonus-grid">
             <figure class="bonus-card revelar"><img src="img/bonus-semaforo-emocoes.webp" width="420" height="594" loading="lazy" decoding="async" alt="Capa do bônus Semáforo das Emoções"><figcaption><span class="bonus-tag">Bônus</span><b>Semáforo das Emoções</b><small>Autocontrole com velcro: parar, pensar e agir</small></figcaption></figure>
