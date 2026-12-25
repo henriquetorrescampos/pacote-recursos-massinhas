@@ -225,12 +225,12 @@
 
     /* Galeria */
     .benef{background:#fff}
-    .benef-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
-    .benef-card{background:var(--creme);border-radius:18px;padding:16px 14px;border:2px solid var(--creme-2)}
-    .benef-ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.45rem;margin-bottom:10px}
-    .benef-card h3{font-size:1.02rem;line-height:1.2;margin:0 0 6px}
-    .benef-card p{margin:0;font-size:.9rem;line-height:1.45;color:var(--texto-2)}
-    @media(min-width:760px){.benef-grid{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}.benef-card{padding:24px 22px}.benef-card h3{font-size:1.2rem}.benef-card p{font-size:1rem}}
+    .benef-grid{display:grid;gap:12px;margin-top:22px}
+    .benef-card{background:var(--creme);border-radius:18px;padding:14px 16px;border:2px solid var(--creme-2);display:flex;gap:14px;align-items:flex-start}
+    .benef-ico{flex:none;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem}
+    .benef-card h3{font-size:1.05rem;line-height:1.2;margin:2px 0 4px}
+    .benef-card p{margin:0;font-size:.92rem;line-height:1.45;color:var(--texto-2)}
+    @media(min-width:760px){.benef-grid{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}.benef-card{display:block;padding:24px 22px}.benef-ico{margin-bottom:12px}.benef-card h3{font-size:1.2rem}.benef-card p{font-size:1rem}}
     .galeria{background:var(--rosa-claro)}
     .carrossel{position:relative;margin-top:28px}
     .trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
@@ -420,12 +420,9 @@
           <h2 id="t-benef">O que seu filho <span class="destaque-l">ganha</span> <span style="white-space:nowrap">com o kit</span></h2>
         </div>
         <div class="benef-grid">
-          <div class="benef-card revelar"><span class="benef-ico" style="background:#FFE9D6" aria-hidden="true">📵</span><h3>Menos tela, mais mão na massa</h3><p>Uma alternativa divertida ao celular, que prende a atenção de verdade.</p></div>
-          <div class="benef-card revelar"><span class="benef-ico" style="background:#E4F6E8" aria-hidden="true">✋</span><h3>Coordenação motora fina</h3><p>Força nas mãos e movimento de pinça: a base para segurar o lápis.</p></div>
-          <div class="benef-card revelar"><span class="benef-ico" style="background:#FFF4CC" aria-hidden="true">🎨</span><h3>Cores, formas e números</h3><p>A criança aprende brincando, sem perceber que está estudando.</p></div>
-          <div class="benef-card revelar"><span class="benef-ico" style="background:#E3EEFF" aria-hidden="true">🧠</span><h3>Foco e concentração</h3><p>Missões curtas, com começo, meio e fim, que a criança consegue concluir.</p></div>
-          <div class="benef-card revelar"><span class="benef-ico" style="background:#FFE7F0" aria-hidden="true">🖨️</span><h3>Imprimiu, brincou</h3><p>Sem preparo: imprima, plastifique e use de novo quantas vezes quiser.</p></div>
-          <div class="benef-card revelar"><span class="benef-ico" style="background:#EFE7FF" aria-hidden="true">🏫</span><h3>Casa, escola e consultório</h3><p>Use com quantas crianças quiser, sem pagar nada a mais.</p></div>
+          <div class="benef-card revelar"><span class="benef-ico" style="background:#FFE9D6" aria-hidden="true">📵</span><div><h3>Menos tela, mais mão na massa</h3><p>Uma alternativa divertida ao celular, que prende a atenção de verdade.</p></div></div>
+          <div class="benef-card revelar"><span class="benef-ico" style="background:#E4F6E8" aria-hidden="true">✋</span><div><h3>Coordenação motora fina</h3><p>Força nas mãos e movimento de pinça: a base para segurar o lápis.</p></div></div>
+          <div class="benef-card revelar"><span class="benef-ico" style="background:#FFF4CC" aria-hidden="true">🎨</span><div><h3>Cores, formas e números</h3><p>A criança aprende brincando, sem perceber que está estudando.</p></div></div>
         </div>
       </div>
     </section>
