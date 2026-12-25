@@ -41,8 +41,8 @@
   <!-- Performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="img/hero-massinha-mobile.webp" media="(max-width: 959px)" fetchpriority="high">
-  <link rel="preload" as="image" href="img/hero-massinha.webp" media="(min-width: 960px)">
+  <link rel="preload" as="image" href="img/hero-real-mobile.webp" media="(max-width: 959px)" fetchpriority="high">
+  <link rel="preload" as="image" href="img/hero-real.webp" media="(min-width: 960px)">
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap"></noscript>
   <script>document.documentElement.classList.add('js')</script>
@@ -183,13 +183,13 @@
     .hero-lista{list-style:none;padding:0;display:grid;gap:8px}
     .hero-lista li{display:flex;gap:10px;align-items:flex-start;font-weight:700}
     .check{flex:none;width:24px;height:24px;border-radius:50%;background:var(--verde);color:#fff;display:grid;place-items:center;margin-top:2px}
-    .hero-img{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--sombra);border:4px solid #fff;aspect-ratio:960/520;background:#FFE3C2}
+    .hero-img{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--sombra);border:4px solid #fff;aspect-ratio:4/3;background:#FFE3C2}
     .hero-img picture{display:block;height:100%}
     .hero-img img{width:100%;height:100%;object-fit:cover}
-    .selo-100{position:absolute;right:14px;top:14px;width:96px;height:96px;border-radius:50%;background:var(--laranja);color:#fff;border:5px solid #fff;display:grid;place-items:center;text-align:center;font-family:var(--titulo);font-weight:800;line-height:.9;box-shadow:var(--sombra-2);transform:rotate(8deg)}
+    .selo-100{position:absolute;left:14px;bottom:14px;width:96px;height:96px;border-radius:50%;background:var(--laranja);color:#fff;border:5px solid #fff;display:grid;place-items:center;text-align:center;font-family:var(--titulo);font-weight:800;line-height:.9;box-shadow:var(--sombra-2);transform:rotate(-8deg)}
     .selo-100 b{font-size:1.6rem;display:block}
     .selo-100 small{font-size:.8rem}
-    @media(max-width:600px){.selo-100{width:72px;height:72px;border-width:3px;right:8px;top:8px}.selo-100 b{font-size:1.12rem}.selo-100 small{font-size:.64rem}}
+    @media(max-width:600px){.selo-100{width:72px;height:72px;border-width:3px;left:8px;bottom:8px}.selo-100 b{font-size:1.12rem}.selo-100 small{font-size:.64rem}}
     .preco-hero{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;margin:0 0 6px}
     .preco-hero .de{text-decoration:line-through;color:var(--texto-2);font-weight:700}
     .preco-hero .por{font-family:var(--titulo);font-weight:800;font-size:2rem;line-height:1.1;color:var(--verde)}
@@ -201,8 +201,8 @@
       .marca{font-size:1.25rem;margin-bottom:18px} .marca-icone{width:40px;height:40px}
       .hero h1{margin-bottom:.5em} .hero-sub{font-size:1.15rem;margin-bottom:18px} .hero-lista{margin:0 0 22px}
       .preco-hero .por{font-size:2.2rem}
-      .hero-img{aspect-ratio:5/4;border-radius:28px;border-width:6px;margin:0;align-self:center}
-      .hero-img img{object-position:42% center}
+      .hero-img{aspect-ratio:4/3;border-radius:28px;border-width:6px;margin:0;align-self:center}
+      .hero-img img{object-position:center}
       .hero .cta-bloco{margin-left:0;text-align:left}
       .hero .micro{justify-content:flex-start}
     }
@@ -402,9 +402,9 @@
       </div>
       <div class="hero-img">
         <picture>
-          <source media="(max-width: 959px)" srcset="img/hero-massinha-mobile.webp" width="960" height="520">
-          <img src="img/hero-massinha.webp" width="1600" height="650" fetchpriority="high" decoding="async"
-             alt="Kit de pranchas de massinha: menina e gatinho modelando bolinhas e cobrinhas de massinha colorida">
+          <source media="(max-width: 959px)" srcset="img/hero-real-mobile.webp" width="800" height="600">
+          <img src="img/hero-real.webp" width="1200" height="900" fetchpriority="high" decoding="async"
+             alt="Criança cortando uma banana de massinha sobre a prancha plastificada Vamos cortar a banana, seguindo as linhas pontilhadas">
         </picture>
         <div class="selo-100" aria-hidden="true"><span><b>+1600</b><small>atividades</small></span></div>
       </div>
